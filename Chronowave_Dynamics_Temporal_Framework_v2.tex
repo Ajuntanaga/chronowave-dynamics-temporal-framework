@@ -1,0 +1,545 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo,amsmath,amssymb,booktabs,longtable}
+\usepackage[margin=1in]{geometry}
+\usepackage{microtype,xcolor}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal]{hyperref}
+\setlength{\parskip}{4pt}
+\emergencystretch=3em
+\newcommand{\dd}{\mathrm d}
+\title{Chronowave Dynamics: Temporal Framework\\[5pt]\large Second edition: coordinates, clocks, and predictive observables}
+\author{Anthony M. Vargas}
+\date{December 14, 2026}
+\begin{document}\maketitle
+
+\begin{abstract}
+The Temporal Framework is reformulated as a calculational language for spatial light-times, proper time, spectral periods, and decay times. Its central substitution is $s_i=x_i/c$, together with the full chain rule for a nonuniform clock. This edition derives quantities that can actually be compared: atomic lifetimes and branching fractions, a bound-electron magnetic response, orbital clock rates, and retarded signal-arrival times. A finite-mass hydrogen calculation predicts four E1 lifetimes within $0.012\%$ of the selected reference calculations without fitting wavelengths or lifetimes. The result supports this calculational implementation of established emission physics. It does not establish three independent timelike dimensions or a replacement for relativistic time dilation. Gravity and cosmology are retained as source and conservation problems with explicit tests. The search for a new law remains open, with specific candidate consequences rather than a declaration of discovery.
+\end{abstract}
+\tableofcontents
+\section{What changes in this edition}
+The first edition, \emph{Chronowave Dynamics -- Temporal Framework}, is a 416-page collection of proposals, calculations, and discussions. This second edition is a consolidated technical manuscript. The original remains the historical record; the equations and conclusions below supersede conflicting claims in it. The companion gravity, GNSS, dark-energy, and quantum revisions provide the specialized calculations.
+
+Three questions govern the revision: Does a temporal substitution preserve the equation? Does an additional assumption predict an independently measurable quantity? Is that prediction different from an already known result? A useful reformulation can answer the first two positively without answering the third. Institutional affiliation has no role in these criteria: dimensions, derivations, reproducible values, and independent observations do.
+
+\section{Four different meanings of time}
+Let $t$ be coordinate time, $\tau_p$ proper time along a specified worldline, $s_i=x_i/c$ spatial light-time coordinates, and $T_{if}=2\pi/\omega_{if}$ a transition period. A lifetime is written $L_i$ to avoid confusing it with $\tau_p$. All have units of seconds; they remain different observables.
+\begin{equation}
+ \dd\tau_p^2=\dd t^2-\sum_i\dd s_i^2,\qquad
+ a(t)=\frac{\dd t}{\dd\tau_p}=\gamma=\frac1{\sqrt{1-v^2/c^2}}.
+\end{equation}
+These metric and Lorentz-factor formulas assume flat spacetime and inertial coordinates. The coordinate substitution preserves the metric signature: three negative spatial directions and one positive time direction. Expressing distances in seconds does not turn the three spatial directions into additional physical time axes. The equation $t=\gamma\tau_p$ requires constant speed and compatible origins; generally one must integrate $\dd\tau_p=\dd t/\gamma(t)$.
+
+For a monotone parameter $u$ with $a=\dd t/\dd u>0$,
+\begin{equation}
+ \partial_t=a^{-1}\partial_u,\qquad
+ \partial_t^2=a^{-2}\left(\partial_u^2-\frac{a'}a\partial_u\right),\qquad
+ \partial_{x_i}=c^{-1}\partial_{s_i},\quad \dd^3x=c^3\dd^3s.
+ \label{eq:chain}
+\end{equation}
+Here $a'=\dd a/\dd u$. Dropping the derivative of $a$ changes a second-order equation. A product $s_1s_2s_3$ has units of time cubed and can represent spatial volume divided by $c^3$; it is not itself a clock reading. A power series should use a stated scale, for example $f(t)=\sum_n b_n(t/t_0)^n$, and cannot redefine $t^0$ as $1/t$.
+
+
+\section{Proper seconds and coordinate seconds: the clock map}
+Both clocks use the SI second, but they are different quantities. Along the specified source worldline define
+\[
+ q=\frac{dt}{d\tau_p},\qquad N=\frac{d\tau_p}{dt}=q^{-1}>0.
+\]
+The labels ``proper seconds'' and ``coordinate seconds'' identify the clock; they are not new independent base dimensions. The equality $q=\gamma$ applies to inertial Minkowski coordinates. A general coordinate lapse need not be a Lorentz factor or exceed one. Spatial light-time $s_i=x_i/c$ retains its spatial metric signature. A bound-state mass response $b=\langle\beta\rangle$ is distinct from this worldline lapse.
+For a scalar $f(\tau_p(t))$, direct differentiation gives
+\begin{align}
+ f_t&=Nf_{\tau_p},\\
+ f_{tt}&=N^2f_{\tau_p\tau_p}+N_t f_{\tau_p},\\
+ f_{ttt}&=N^3f_{\tau_p\tau_p\tau_p}+3NN_t f_{\tau_p\tau_p}+N_{tt}f_{\tau_p}.
+\end{align}
+The standalone \emph{Proper and Coordinate Seconds Audit} in this bundle gives the intermediate steps, examples and numerical checks. These rules implement the framework's $dt/d\tau_p$ emphasis without changing a physical model merely by relabelling its clock.
+
+\section{Atomic structure: mass response and temporal coordinates}
+With $t_C=\hbar/(mc^2)$ the Dirac equation becomes
+\begin{equation}
+ i\partial_t\psi=\left[-i\boldsymbol\alpha\cdot\nabla_s+
+ \frac\beta{t_C}+\frac{V(c\mathbf s)}\hbar\right]\psi.
+\end{equation}
+This is an exact coordinate transformation. It still needs the potential, state, and boundary conditions. For a fixed mass-independent central external potential, Hellmann--Feynman and the Dirac virial identity give
+\begin{equation}
+ b\equiv\langle\beta\rangle=\frac{\partial E}{\partial(mc^2)},\qquad
+ E=mc^2b+\langle V+rV'\rangle.
+\end{equation}
+For a homogeneous potential $V\propto r^k$ with a fixed energy zero, the extra term is $(k+1)\langle V\rangle$. Coulomb's $k=-1$ removes it. This is uniqueness within that homogeneous family, not a theorem excluding every conceivable potential. If $V$ depends on mass, the mass derivative also contains $\langle\partial V/\partial(mc^2)\rangle$.
+
+For a free positive-energy momentum eigenstate, $b=1/\gamma$. A general wave packet gives a momentum average; an interacting bound-state mass response does not by itself define a unique classical trajectory or a measured proper-time operator. The temporal periodic table can use $b$ consistently as a dimensionless mass response while keeping the stronger clock interpretation as an additional interpretation.
+
+\subsection{A second observable: magnetic response}
+For the central-field Dirac problem, with angular quantum number $\kappa$ and total angular momentum $j$,
+\begin{equation}
+ g_D=-\frac{\kappa(1-2\kappa b)}{2j(j+1)},\qquad
+ g_D(1s)=\frac23(1+2b).
+\end{equation}
+This is the established bound-$g$ relation of Karshenboim, Lee and Milstein~\cite{klm}. It makes the mass-response quantity independently useful beyond displaying energy in another unit. A finite-radius potential of the form $V(r,R)=R^{-1}v(r/R)$ at fixed coupling gives
+\begin{equation}
+ b=\frac{E+R\partial_RE}{mc^2}
+ =t_C\left(\omega+t_R\frac{\partial\omega}{\partial t_R}\right),\qquad t_R=R/c.
+\end{equation}
+The uranium uniform-sphere calculation gives $b=0.7420669443$, $g_D=1.6560892591$, versus point-nucleus $g_D=1.6548461699$. Numerical agreement between the radial magnetic integral and this identity is about $2\times10^{-11}$. That is an internal consistency check of the specified model, not an experimental accuracy claim; QED, recoil, and many-electron effects are omitted.
+
+\section{A cubic law with a specified mechanism}
+For spontaneous electric-dipole emission in three-dimensional vacuum,
+\begin{align}
+ A_{if}&=\frac{4\alpha\omega_{if}^3}{3c^2}|\mathbf r_{if}|^2
+       =\frac{32\pi^3\alpha}{3}\frac{t_{d,if}^2}{T_{if}^3},\\
+ L_i^{-1}&=\sum_f A_{if},\qquad
+ B_{if}=\frac{A_{if}}{\sum_g A_{ig}},\qquad t_{d,if}=|\mathbf r_{if}|/c.
+ \label{eq:e1}
+\end{align}
+The mode density supplies two powers of frequency; the squared one-photon electric-field coupling supplies the third. This explains the exponent. It is established E1 physics, and its applicability is limited by selection rules, the dipole approximation, and the electromagnetic environment. A cavity changes the mode density. A zero E1 rate does not exclude two-photon or other decay.
+
+
+\paragraph{Which seconds enter the cubic emission law?}
+Let $K=32\pi^3\alpha/3$. The displayed emission law uses a source-rest frequency, source-rest dipole $t_d=r/c$, and decay rate per source proper second. With constant $q=dt/d\tau_p$,
+\begin{align}
+ T_t&=qT_{\tau_p},& A_t&=A_{\tau_p}/q,& L_t&=qL_{\tau_p},\\
+ \boxed{A_t=Kq^2\frac{t_d^2}{T_t^3}},&&
+ \frac{A_t}{\omega_t}&=\frac{A_{\tau_p}}{\omega_{\tau_p}}.
+\end{align}
+Step one is to count the same decays: $A_tdt=A_{\tau_p}d\tau_p$. Step two is to count the same phase cycles: $\omega_tdt=\omega_{\tau_p}d\tau_p$. Step three substitutes $T_{\tau_p}=T_t/q$ into the rest formula. The surviving factor is $q^2$. At $q=2$, hydrogen's $2p$ lifetime becomes $3.192387786$ coordinate ns from $1.596193893$ proper ns. Substituting $T_t$ alone would instead give $12.769551145$ ns, four times too large. Branching fractions remain unchanged because all channel rates acquire the same $1/q$.
+For a varying lapse, use the event hazard $\Gamma_t=N\Gamma_{\tau_p}$ and
+\[
+ S(t)=\exp\left[-\int_{t_0}^{t}\Gamma_{\tau_p}(\tau_p(t'))N(t')\,dt'\right].
+\]
+Here $2\pi/\omega_t$ is an instantaneous period; a finite cycle interval must be integrated if $N$ changes within the cycle. Photon reception additionally needs the propagation and Doppler map. These are corrections to the use of the existing E1 law, not a new emission mechanism.
+
+For hydrogen, use $\mu=m_em_p/(m_e+m_p)$, $a_\mu=\hbar/(\mu c\alpha)$, hydrogenic radial functions with that same scale, and
+\begin{equation}
+ \omega_{if}=\frac{\mu c^2\alpha^2}{2\hbar}
+ \left(\frac1{n_f^2}-\frac1{n_i^2}\right).
+\end{equation}
+The angular factor multiplying the squared radial integral is $\max(l_i,l_f)/(2l_i+1)$ for allowed $\Delta l=\pm1$. No measured wavelength or lifetime is inserted in the following calculation.
+\begin{center}\begin{tabular}{lrrr}\toprule
+State & $L$ predicted (ns)&Reference (ns)&Difference (\%)\\\midrule
+$2p$ &1.596194&1.596195&$-0.000049$\\
+$3s$ &158.388772&158.370682&$+0.011422$\\
+$3p$ &5.271453&5.271537&$-0.001583$\\
+$3d$ &15.467654&15.467665&$-0.000073$\\\bottomrule
+\end{tabular}\end{center}
+Reference values invert the summed rates in Wiese and Fuhr, Table 6~\cite{wf}, which identifies them as advanced calculations. Digits below the reference's printed precision are numerical comparisons, not demonstrated physical accuracy. The $3p$ branch is $88.16649\%$ to $1s$ and $11.83351\%$ to $2s$.
+
+\subsection{What the periodic table must represent}
+The Coulomb $3s$, $3p$, and $3d$ energies coincide, while their lifetimes differ by a factor of about 30. An energy clock alone cannot determine the decay clock. The substantive extension is a transition network: levels are nodes, allowed channels are directed edges, and $(T_{if},t_{d,if})$ determine rates and branching fractions. Dipole matrix elements are necessary inputs from wavefunctions or measurements; renaming them does not calculate them. Finite mass must be used consistently in both periods and dipoles. This corrects the previous hydrogen example's mixture of a measured wavelength and infinite-mass Bohr radius.
+
+\section{Proper time, decay, and signal arrival}
+A constant rest-frame decay rate $\Gamma_0$ gives
+\begin{equation}
+ S(t)=\exp[-\Gamma_0\tau_p(t)],\qquad
+ \Gamma_t=\Gamma_0\frac{\dd\tau_p}{\dd t}=\frac{\Gamma_0}{a}.
+\end{equation}
+At constant speed the lab mean lifetime is $\gamma/\Gamma_0$. A signal's reception clock is different again. For uniform circular motion of radius $\rho$, observed far away along the tangent at $t=0$,
+\begin{equation}
+ t_{\rm arr}=t-\frac\rho c\sin\frac{\beta ct}\rho
+ =(1-\beta)t+\frac{\beta^3c^2}{6\rho^2}t^3+O(t^5).
+\end{equation}
+The acceleration is transverse, so its projected quadratic term vanishes; the jerk sets the cubic coefficient. Equating linear and cubic terms gives
+\begin{equation}
+ t_*^2=\frac{6\rho^2(1-\beta)}{\beta^3c^2},\qquad
+ t_*\sim\frac{\sqrt3\rho}{\gamma c},\qquad
+ t_{\rm arr}(t_*)\sim\frac{\sqrt3\rho}{\gamma^3c}.
+\end{equation}
+The last coefficient includes both equal terms: each is asymptotically $\sqrt3\rho/(2\gamma^3c)$. This is radiation arrival geometry~\cite{schwinger}, not cubic proper-time dilation.
+
+\section{Gravity and cosmology: sources determine the result}
+For $T_M=GM/c^3$ and $s=r/c$, Newtonian gravity is $\Phi/c^2=-T_M/s$. With $\rho_s=c^3\rho$, the field equation is $\nabla_s^2(\Phi/c^2)=4\pi G\rho_s/c^3$. Thus a new spatial-light-time kernel predicts a source distribution; it cannot be inserted as a vacuum point-mass law without changing the field equation. The companion gravity paper derives that the Gaussian kernel implies a negative outer effective density and zero total mass at infinity.
+
+For a homogeneous, separately conserved component with mass density $\rho=A t^{-n}$ in cosmic proper time, continuity instead gives
+\begin{equation}
+ w=\frac p{\rho c^2}=-1+\frac n{3Ht}.
+\end{equation}
+The cubic choice gives $w=1/2$ when $Ht=2/3$, and $w=0$ when $Ht=1$. It does not automatically accelerate expansion. A constant temporal volume can give constant density and $w=-1$; this reproduces the cosmological-constant form without deriving its magnitude or origin. The cosmology revision develops these conditions.
+
+
+\subsection{A cross-observable prediction from the original Gaussian kernel}
+Retaining $\phi=-T_Me^{-as^2}/s$, set $y=as^2$. The circular and radial oscillation frequencies follow by differentiating this potential, not by fitting them separately:
+\begin{align}
+ \Omega^2&=T_Ms^{-3}e^{-y}(1+2y),\\
+ \kappa_r^2&=T_Ms^{-3}e^{-y}(1+4y-4y^2).
+\end{align}
+With the potential zero fixed at infinity, escape and circular speeds define $D=v_{\rm esc}^2/(2v_c^2)=1/(1+2y)$. Eliminating $y=(D^{-1}-1)/2$ gives
+\begin{equation}
+ \boxed{\frac{\kappa_r^2}{\Omega^2}=4-2D-D^{-1}.}
+\end{equation}
+For example, $D=2/3$ requires $\kappa_r^2/\Omega^2=7/6$; $D=1/3$ requires $1/3$. Stable circular orbits require $1-1/\sqrt2<D\le1$. This is a definite consistency relation for this ansatz, derived here for the project. Its mathematical kernel has prior screened-potential use; no priority claim or observational success is established. Its $D<1$ also conflicts with an isolated everywhere-positive spherical Newtonian source, for which exterior positive mass can only increase escape energy and $D\ge1$. The gravity revision derives both this obstacle and a positive Gaussian-density replacement with $\phi=-T_M\operatorname{erf}(\sqrt a s)/s$.
+
+\subsection{Closing the inverse-cubic density dynamically}
+Retain cosmic proper seconds $\tau$, a dimensionless scalar $\chi$, and a potential $U$ in s$^{-2}$. For $\rho=A\tau^{-3}$, let $C^2=8\pi GA/3$. The canonical closure gives
+\[
+ \chi_\tau^2=3C\tau^{-5/2},\quad
+ \chi=\chi_\infty-4\sqrt{3C}\tau^{-1/4},\quad
+ U=3C^2u^{12}-\tfrac32Cu^{10},\quad
+ u=\frac{\chi_\infty-\chi}{4\sqrt{3C}}.
+\]
+Here $[C]=\mathrm{s}^{1/2}$ and $[u]=\mathrm{s}^{-1/4}$. The dark-energy revision derives the density, pressure, field equation and every cancellation with seconds retained. In coordinate seconds the field equation is $\chi_{tt}-(N_t/N)\chi_t+3H_t\chi_t+N^2U_{,\chi}=0$. The density remains $A\tau(t)^{-3}$; replacing it by $At^{-3}$ changes the model. The inherited $w\simeq+0.132$ at the stated present normalization still fails late acceleration.
+
+
+\section{Solving the retained temporal field equation}
+The separate paper \emph{Temporal Field Equations: Worked Exact Solutions}, included in this volume, retains the original scalar Hessians with constant coefficients as
+\[
+ G_{ab}+\nabla_a\nabla_bf=S_{ab},\qquad
+ f=\alpha_2h_2(\Theta)+\alpha_3h_3(\Theta).
+\]
+Here $f$ is dimensionless, and spatial light-time coordinates and proper time have units of seconds. The original source needs a tensor definition and closure; $S=0$ is therefore an explicit zero-total-source specialization.
+
+In flat homogeneous cosmic proper time, direct calculation gives
+\[
+ \ddot f=-3H^2,\qquad 2\dot H+3H^2+H\dot f=0.
+\]
+The system has an exact quadrature. Eliminating $\dot f/H$ gives the conditional expansion discriminator
+\[
+ \boxed{j=q_{\rm dec}^2+\tfrac12q_{\rm dec}+2\ge31/16},
+ \quad q_{\rm dec}=-\frac{a\ddot a}{\dot a^2},\quad
+ j=\frac{a^2\dddot a}{\dot a^3}.
+\]
+A finite polynomial $f(\tau)$ of degree at least two cannot solve this spatially flat zero-source homogeneous sector. With a conserved nonzero source, $f=\lambda\tau^3$ instead permits $a\propto\tau^m$ with $m=1\pm\sqrt{5/3}$ and fixes the density and pressure. That calculation supplies required source terms, not their microscopic origin.
+
+An inhomogeneous null scalar admits a different exact solution:
+\[
+ \dd\sigma^2=-2\dd u\dd v+\dd x^2+\dd y^2+K\dd u^2,
+ \quad K=\tfrac12 f''(u)(x^2+y^2).
+\]
+For $f=c_0+c_1u+c_2u^2+c_3u^3$, transverse separation obeys $X''=(c_2+3c_3u)X$, explicitly solved by Airy functions. The null coordinate $u$ is not proper time; along a geodesic $u=k\tau+u_0$ supplies the conversion. This plane-wave construction is exact but not an isolated finite-energy source.
+
+For a smooth compact scalar pulse with both $f_u=0$ and $K=0$ outside its support, the same raw equation forces a subsequent transverse caustic. With $E_f=\int e^f f_u^2\,\dd u$, the delay in $u$ is at most $4e^{f_+}/E_f$; a positive shear integral strengthens this bound for matrix-valued polarization. Divide the delay by $|k|$ to express it in the detector's proper seconds. This is an exact consequence of the stated original equation and plane-wave geometry.
+
+The worked paper also derives an action completion,
+\[
+ I_Z=\int\sqrt{-g}\,e^{-f}[R+Z(\nabla f)^2-2U],\mathrm d^4x.
+\]
+For fixed $U=0$ and $Z<3/2$ it maps to the established Einstein--massless-scalar evolution problem. Its simplest $Z=1$ version predicts the unacceptable weak-field value $\gamma=0$ if matter couples minimally to this metric and the scalar is unscreened. Changing $Z$ modifies the field equation explicitly. The resulting weak plane-pulse velocity memory and static deflection parameter obey
+\[
+ \lim_{\varepsilon\to0}\frac{-4B}{\int(h_b')^2\mathrm du}
+ =3-2Z=\frac{1+\gamma}{1-\gamma}.
+\]
+This is a derived consistency test of the specified completion, with its source, coupling and detector assumptions stated in the worked paper. Neither empirical accuracy nor new-law priority has been established. The field solutions, source conservation checks, and coordinate/proper-time conversions now provide concrete equations on which to test those questions.
+
+\subsection{Finite-source evolution and a data comparison}
+The worked paper now evolves regular finite-energy spherical data in that completion, reconstructing its constraints at each time step. The numerical field converges at order $3.997$. For weak time-symmetric data the paired proper-clock excess obeys $D_{\rm even}/M\to1/(3-2Z)$. More generally it measures incoming energy: $D_{\rm even}=2M_{\rm in}/(3-2Z)+O(\varepsilon^4)$. Outgoing data can have nonzero energy and zero leading central response. These are conditional predictions of the declared coupling; paired scalar preparations and calibrated clock rates would be needed to measure them.
+
+A further exact initial-data result retains finite amplitude. Write $\chi=\varepsilon F(r)$, $\Pi=\varepsilon P(r)$, $x=\varepsilon^2$, and
+\[
+ J(r)=\frac14\int_r^\infty\rho\,[F_r^2+P^2]\,\dd\rho.
+\]
+Here $r$ is radial light-time in seconds, $P$ has units of inverse seconds, and $J$ is dimensionless. Solving the radial constraints gives
+\[
+ M(x)=\frac12\int_0^\infty[1-e^{-xJ(r)}],\dd r,\qquad
+ \left.\frac{\dd\tau_{J,\pm}}{\dd t}\right|_{r=0}
+ =e^{-xJ(0)\pm\varepsilon F(0)/(2\sqrt{3-2Z})}.
+\]
+$M$ is the geometrized mass in seconds. The paired geometric-mean rate is exactly $e^{-xJ(0)}$; the reciprocal rate $\dd t/\dd\tau_{J,\pm}$ is the corresponding individual inverse. Increasing amplitude need not increase an individual proper-clock rate: its linear conformal contribution competes with quadratic gravitational slowing.
+
+The complete fixed-profile curve $M(x)$ also determines $J(r)$ through an explicit Laplace inverse and hence predicts this geometric-mean clock rate. It cannot separate $F_r^2$ from $P^2$ or determine the scalar's sign. This exact inverse is ill-conditioned with noisy, finite observations. The worked paper supplies its derivation and an analytic Gaussian momentum example. Separately, a directly solved fifth-amplitude wave correction reduces the Gaussian pulse's finite-time field error by factors of approximately $49$--$383$ in the tested amplitudes. These are mathematical predictions of the declared completion, without fitted response coefficients or a claimed measurement.
+
+The original zero-source homogeneous equations also give a closed expansion curve. Under a fixed retrospective Pantheon+ comparison, calibrating on 715 low-redshift light-curve rows and predicting the remaining 875 with the full covariance retained gives a conditional log-score difference of $-6.223$ against flat $\Lambda$CDM. The equal-parameter full-data minima are $\chi^2=1415.49$ and $1402.92$, respectively. Thus this specific source-free cosmological model loses that comparison. The following conserved-dust closure is tested separately, with its assumptions fixed before evaluating its BAO prediction. The worked paper records the data hashes, prior, covariance treatment, exact equations and reproduction scripts.
+
+
+
+\subsection{A closed dust branch and its independent-distance test}
+Retaining the same Hessian equation while specifying $S_{ab}=\rho u_a u_b$ and separately conserved geodesic dust gives, in proper seconds,
+\[
+ \dot p=\rho-3H^2,\quad \dot H=-\tfrac12(3H^2+Hp),\quad
+ \dot\rho=-3H\rho,\qquad p=\dot f.
+\]
+Define $r=p/H$, $\Omega=\rho/(3H^2)$, $L=\ln a$. Then
+\[
+ r_L=3(\Omega-1)+\tfrac12r(3+r),\quad \Omega_L=r\Omega,
+ \quad f-\ln\Omega=\mathrm{constant}.
+\]
+The matter fixed point $(r,\Omega)=(0,1)$ has a unique negative unstable branch, up to the expansion origin and overall scale. It evolves toward $(r_-,0)$, $r_-=(-3-\sqrt{33})/2$, and fixes
+\[
+ j=q_{\rm dec}^2+\tfrac12q_{\rm dec}+2-\tfrac32\Omega.
+\]
+This is a predictive matter closure of the retained equation: after choosing the present location on this orbit, $\Omega_0$ and $j_0$ are no longer independent parameters. It recovers an early matter-dominated expansion but ultimately reaches a finite-proper-time big rip.
+
+With the same supernova protocol, its conditional log-score difference against flat $\Lambda$CDM is $-0.273$, and its full-sample minimum is $\chi^2=1403.75$. At that fit it predicts $\Omega_0=0.33770$, $j_0=1.52471$. These are inferred predictions, not measured confirmations. Using the supernova posterior to predict the 13-entry DESI DR2 BAO vector, marginalizing a common distance scale $c/(H_0r_d)\in[10,50]$, gives a conditional log-score difference $-2.906$, or predictive density ratio $0.0547$. Jointly refitting yields $\chi^2=1423.11$ versus $1416.14$ for the comparator. Thus the dust closure improves substantially on the zero-source distance curve but does not win this cross-observable test. The worked paper supplies the derivations, covariance, priors, source links and executable calculations.
+
+\subsection{Complete solutions and an exact pulse response}
+The worked field-equation companion now solves the spatially open raw zero-source equations using cosmic proper seconds. With $y=da/d\tau$ and $z=a\,df/d\tau$, its conformal-time system is
+\[y'=(1-y^2-yz)/2,\qquad z'=yz-3y^2+3.\]
+At a bounce $y=0$, the complete family has $z_*\le z_b\le-z_*$, where the stable-manifold boundary is numerically $z_*=-2.93223371472$. The proof characterizes this threshold implicitly; the displayed decimal is numerical. Interior ends have $a\sim C|\tau|^{1/5}$ and $f\sim25|\tau|^{8/5}/(8C^2)$; critical ends approach a Milne geometry. Curvature stays finite. This is a solution of the retained equation, although its effective source violates the null energy condition near the bounce.
+
+A separate bounded null pulse has $f_U=A\operatorname{sech}(U/T)$ and an exact transverse response $X/X_0=P_\nu(-\tanh(U/T))$, with $\nu(\nu+1)=\kappa A^2T^2/4$. Its final velocity coefficient is $-2\sin(\pi\nu)/(\pi T)$. For $\nu>0$ it has $\lceil\nu\rceil$ simple focusing locations per transverse equation. The companion derives the associated auxiliary spectrum and its equality case in the OpenAI sharp Lieb--Thirring result. The spectrum is an auxiliary mathematical operator, not a measured particle spectrum. The pulse has infinite transverse extent; its raw-equation intersection requires the stated $\kappa=1$ specialization.
+
+The spatial-gradient calculation is also constructive: an exact finite-amplitude wave reduces to a Bessel boundary problem, and a curved-leaf warped family is geodesically complete. A spatial derivative $df/ds$ does not equal $d\tau/dt$. For fixed spatial position in the complete family the latter is $a(s)/\ell$, where $t=\ell T$ is the chosen coordinate clock. The companion supplies the tensor equations and completeness proofs.
+
+\subsection{A static restriction from the original field equation}
+For $\dd\sigma^2=-e^{2\nu}\dd t^2+(1-2m/r)^{-1}\dd r^2+r^2\dd\Omega^2$ and $f=f(r)$, regular-center data imply $m=-4n^2r^5/5+O(r^7)$, $n=\nu''(0)/2$. The worked paper proves that $\dd(m/r)/\dd\ln r$ remains negative on every nonflat smooth center branch. It therefore cannot approach the asymptotically flat value $m/r\to0$. This rules out a smooth regular isolated static spherical zero-source configuration within this ansatz. A physical body requires a specified source and its conservation equations; replacing the result with an arbitrary reconstructed source would not solve that requirement.
+
+\section{A differential cubic phase gives a sixth-power visibility test}
+A common phase factor multiplying every component of a state is unobservable. A measurable version of the original cubic phase therefore needs two paths or states with a coefficient difference:
+\begin{equation}
+ \Delta\phi(t)=\Delta\omega\,t+\Delta C_3t^3,\qquad
+ \frac{\dd\Delta\phi}{\dd t}=\Delta\omega+3\Delta C_3t^2.
+\end{equation}
+Suppose $\Delta C_3$ is constant during each shot but varies between shots as a Gaussian with mean $\mu_3$ and variance $\sigma_3^2$, both specified independently of the visibility data. Complete the square in its characteristic-function integral:
+\begin{align}
+ \langle e^{i\Delta C_3t^3}\rangle
+ &=\frac1{\sqrt{2\pi}\sigma_3}\int e^{-(C-\mu_3)^2/(2\sigma_3^2)+iCt^3}\,\dd C\\
+ &=e^{i\mu_3t^3-\sigma_3^2t^6/2},\\
+ \mathcal V(t)&=e^{-\sigma_3^2t^6/2},\qquad
+ t_{1/2}=(2\ln2)^{1/6}\sigma_3^{-1/3}.
+\end{align}
+Here $[C_3]=\mathrm{s}^{-3}$. A half-visibility time of 1 ns requires $\sigma_3=1.17741\times10^{27}\,\mathrm{s}^{-3}$; 100 ns requires $1.17741\times10^{21}\,\mathrm{s}^{-3}$. These are required noise scales, not measured predictions. Gaussian quadrature checks the formula to $10^{-12}$ absolute tolerance. Other noise spectra or correlations change the envelope. The distinguishing test is to predict visibility from separately measured coefficient fluctuations, alongside linear and quadratic phase-noise controls. The Gaussian identity is established mathematics; the proposed cubic-noise mechanism remains unobserved.
+
+
+\subsection{Separating a cubic clock effect from a clock conversion}
+In the preceding noise model, take the polynomial argument to be elapsed source proper time $\Delta\tau_p$, or explicitly apply the following conversion before using another clock. Expand $\phi=C_0+C_1\Delta\tau_p+C_2\Delta\tau_p^2+C_3\Delta\tau_p^3+\cdots$ at the reference event. The chain rule gives
+\[
+ \boxed{C_{3,t}=N_0^3C_{3,\tau_p}+N_0(N_t)_0C_{2,\tau_p}
+       +\tfrac16(N_{tt})_0 C_{1,\tau_p}.}
+\]
+Thus even lower proper-time orders contribute to a coordinate cubic. For uniform proper acceleration $a_0$ from rest in flat spacetime,
+\[
+ \tau_p(t)=\frac c{a_0}\operatorname{asinh}(a_0t/c)
+ =t-\frac{a_0^2t^3}{6c^2}+O(t^5).
+\]
+The linear proper phase $\omega_0\tau_p$ therefore has $C_{3,t}=-\omega_0a_0^2/(6c^2)$ with no intrinsic cubic coefficient. This is a required kinematic null comparison.
+For a calibrated reference phase $\theta_{\rm ref}=\omega_{\rm ref}\Delta\tau_p$ on the same clock, the assumed quasistatic Gaussian cubic noise instead predicts
+\[
+ \boxed{-2\ln\mathcal V=
+ \left(\frac{\sigma_{3,\tau_p}}{\omega_{\rm ref}^3}\right)^2\theta_{\rm ref}^6.}
+\]
+This eliminates the arbitrary time coordinate from the visibility comparison. It assumes a constant proper reference frequency and independently determined proper cubic noise. It is a testable conditional signature, not evidence that the proposed noise exists. A varying clock map also converts frequency noise into apparent cubic noise; the map must be calibrated before interpretation.
+
+\subsection{A multichannel test that removes a common clock conversion}
+An arbitrary monotone clock map affects every co-located phase channel. Let $\boldsymbol\omega$ be a calibrated vector of constant proper angular frequencies, and let simultaneous phases be
+\[
+ \boldsymbol\Phi=\boldsymbol\omega\,\Delta\tau_p
+       +\mathbf C_2\Delta\tau_p^2+\mathbf C_3\Delta\tau_p^3.
+\]
+Phase is dimensionless; $\omega_i$, $C_{2i}$ and $C_{3i}$ have units of inverse proper seconds, seconds squared and seconds cubed, respectively. Frequency-ratio comparisons between distinct optical clocks are established experimental practice~\cite{bacon}; the calculation here specifies their role in testing the proposed cubic form.
+
+Define the dimensionless projection
+\[
+ P=I-\frac{\boldsymbol\omega\boldsymbol\omega^{\mathsf T}}
+                    {\boldsymbol\omega^{\mathsf T}\boldsymbol\omega},
+ \qquad P\boldsymbol\omega=0.
+\]
+If quadratic phase is absent or independently removed, then
+\begin{equation}
+ \boxed{P\boldsymbol\Phi=P\mathbf C_3\Delta\tau_p^3.}
+\end{equation}
+A shared nonlinear clock applied to otherwise linear phases gives exactly zero, at every event, under this projection. For two nonzero reference frequencies the equivalent measurable difference is
+\[
+ \frac{\Phi_i}{\omega_i}-\frac{\Phi_j}{\omega_j}
+ =\left(\frac{C_{3i}}{\omega_i}-\frac{C_{3j}}{\omega_j}\right)\Delta\tau_p^3.
+\]
+The left side is expressed in proper seconds through the calibrated frequencies; it is not an uncalibrated coordinate-time difference. Plotting it against an independent reference phase replaces $\Delta\tau_p$ by $\theta_{\rm ref}/\omega_{\rm ref}$.
+
+The local coefficient conversion exposes the remaining nuisance term:
+\[
+ P\mathbf C_{3,t}=N_0^3P\mathbf C_{3,\tau_p}
+                +N_0(N_t)_0P\mathbf C_{2,\tau_p}.
+\]
+With at least three channels, weights $\mathbf a$ satisfying $\mathbf a\cdot\boldsymbol\omega=\mathbf a\cdot\mathbf C_2=0$ remove both lower orders. In three channels with independent vectors, one may choose $\mathbf a\propto\boldsymbol\omega\times\mathbf C_2$. Then $\mathbf a\cdot\mathbf C_{3,t}=N_0^3\mathbf a\cdot\mathbf C_{3,\tau_p}$. Weights must be determined from calibrated lower orders, not chosen after seeing a desired residual.
+
+There is an exact limitation. If $\mathbf C_3=\lambda\boldsymbol\omega$, the phases equal $\boldsymbol\omega(\Delta\tau_p+\lambda\Delta\tau_p^3)$. Where that map is monotone, phase comparisons alone cannot distinguish it from a shared clock redefinition. The projection therefore measures differential cubic behavior and cannot validate a universal cubic clock term. This is an identifiability result, not a defect that extra numerical precision can remove.
+
+For shotwise quasistatic random coefficients and a shared clock error $h$, write $\boldsymbol\Phi=\boldsymbol\omega(\Delta\tau_p+h)+\mathbf C_3\Delta\tau_p^3$. Projection removes the clock covariance and its cross-covariances exactly:
+\[
+ P\operatorname{Cov}(\boldsymbol\Phi)P
+ =\Delta\tau_p^6P\operatorname{Cov}(\mathbf C_3)P.
+\]
+This remains conditional on fixed duration and the stated noise model. Frequency calibration errors leak shared clock noise into the projected channel; spatially separated clocks require propagation corrections. Ordinary differential Stark shifts, magnetic shifts, chirps and control errors can also survive the projection. A surviving signal must beat those controls before it supports new physics. The executable examples verify the clock cancellation, exact degeneracy, quadratic contamination and covariance transformation; they are synthetic calculations, not detected signals.
+
+\subsection{A clock-independent geometric criterion for three cubic phases}
+There is a second test when three phase channels are independent, without assuming an already calibrated clock map. Write the phase curve as
+\[
+ \boldsymbol\Phi(\tau_p)=\boldsymbol\Phi_0+\boldsymbol\omega\tau_p
+        +\mathbf C_2\tau_p^2+\mathbf C_3\tau_p^3,
+ \qquad \det(\boldsymbol\omega,\mathbf C_2,\mathbf C_3)\ne0.
+\]
+Its derivative determinant is constant:
+\begin{align}
+ W_{\tau_p}&=\det(\boldsymbol\Phi_{\tau_p},\boldsymbol\Phi_{\tau_p\tau_p},
+                      \boldsymbol\Phi_{\tau_p\tau_p\tau_p})\\
+ &=\det(\boldsymbol\omega+2\mathbf C_2\tau_p+3\mathbf C_3\tau_p^2,
+             2\mathbf C_2+6\mathbf C_3\tau_p,6\mathbf C_3)
+ =12\det(\boldsymbol\omega,\mathbf C_2,\mathbf C_3).
+\end{align}
+For an arbitrary smooth clock conversion $N=\mathrm d\tau_p/\mathrm dt_c>0$, the chain rule gives
+\begin{align}
+ \boldsymbol\Phi_{t_c}&=N\boldsymbol\Phi_{\tau_p},\\
+ \boldsymbol\Phi_{t_ct_c}&=N^2\boldsymbol\Phi_{\tau_p\tau_p}+N_{t_c}\boldsymbol\Phi_{\tau_p},\\
+ \boldsymbol\Phi_{t_ct_ct_c}&=N^3\boldsymbol\Phi_{\tau_p\tau_p\tau_p}
+ +3NN_{t_c}\boldsymbol\Phi_{\tau_p\tau_p}+N_{t_ct_c}\boldsymbol\Phi_{\tau_p}.
+\end{align}
+The derivative transformation is triangular, hence $W_{t_c}=N^6W_{\tau_p}$. Define
+\[
+ \mathrm d\sigma=|W_{t_c}|^{1/6}\mathrm dt_c,
+ \qquad D_\sigma=|W_{t_c}|^{-1/6}\frac{\mathrm d}{\mathrm dt_c}.
+\]
+This is the established equiaffine arc parameter of a space curve~\cite{affinecurve}; it is not a new geometric construction. Because phase is dimensionless, $W_{t_c}$ has units of inverse coordinate seconds to the sixth power and $\sigma$ is dimensionless. A cubic phase curve obeys
+\[
+ \sigma=|12\det(\boldsymbol\omega,\mathbf C_2,\mathbf C_3)|^{1/6}\tau_p+\sigma_0,
+ \qquad \boxed{D_\sigma^4\boldsymbol\Phi=0.}
+\]
+Conversely, on a connected interval with $W\ne0$, this differential condition integrates to a degree-three polynomial in $\sigma$; nonzero $W$ forces independent linear, quadratic and cubic vectors. Thus this is a necessary and sufficient curve-shape test for a nondegenerate cubic under an arbitrary common monotone clock change. An invertible constant change of phase-channel basis only rescales $\sigma$ by a constant and leaves the zero condition unchanged.
+
+The distinction from a cubic in \emph{proper seconds} is essential: this test recovers an intrinsic parameter, but an independent physical clock must establish $\sigma\propto\tau_p$. A nonlinear physical clock could trace the same cubic curve with a non-affine proper parameter. A common-clock signal $\boldsymbol\Phi=\boldsymbol\omega g(t_c)$ has $W=0$ and is outside this test, not evidence of a three-channel cubic. The quartic control $(\tau_p,\tau_p^2,\tau_p^4)$ has $W=48\tau_p$ for $\tau_p>0$, so $\sigma\propto\tau_p^{7/6}$ and $D_\sigma^4\boldsymbol\Phi\ne0$.
+
+The executable symbolic check verifies the determinant transformation, a nonlinear clock example, channel mixing, and the quartic and rank-deficient controls. Repeated differentiation is noise-sensitive (the expanded fourth intrinsic derivative can involve sixth coordinate derivatives); a practical experiment would require a calibrated statistical curve fit and uncertainty study. Neither synthetic agreement nor this established geometric criterion demonstrates a new physical law.
+
+\subsection{A pulse-location test of the cubic phase}
+A stronger test than fitting a sixth-power envelope follows directly from the proposed phase. Write $u=\Delta\tau_p$ for elapsed proper seconds, $T_p$ for total proper duration, and assume that an ideal control pulse reverses the differential phase accumulation without resetting $u$ or the noise coefficients. In the toggling frame,
+\[
+ y_\alpha(u)=\begin{cases}+1,&0<u<\alpha T_p,\\-1,&\alpha T_p<u<T_p.\end{cases}
+\]
+For a shotwise constant coefficient $C_k$ of $u^k$, integration gives every step of the controlled phase:
+\begin{align}
+ \Phi_{k,\alpha}&=\int_0^{T_p}y_\alpha(u)kC_ku^{k-1}\,\dd u\\
+ &=C_k[(\alpha T_p)^k-(T_p^k-(\alpha T_p)^k)]\\
+ &=C_kT_p^k(2\alpha^k-1).
+\end{align}
+The sign switch acts on the differential frequency, not retroactively on the already accumulated phase. Such control must be physically available for the two states or paths. Ideal instantaneous pulses and commuting pure-dephasing evolution are assumptions, not properties established for every proposed framework implementation.
+
+For independent Gaussian fluctuations of $C_1=\delta\omega$ and $C_3$, the characteristic functions multiply. Define $D_\alpha=-2\ln\mathcal V_\alpha$; then
+\begin{equation}
+ \boxed{D_\alpha=\sigma_\omega^2T_p^2(2\alpha-1)^2
+                 +\sigma_3^2T_p^6(2\alpha^3-1)^2.}
+\end{equation}
+The mean coefficients change the phase of the ensemble coherence but not its modulus. The pulse position $\alpha_3=2^{-1/3}=0.793700526$ cancels the quasistatic cubic term. A halfway pulse cancels the linear term instead. With $A=\sigma_\omega^2T_p^2$, $B=\sigma_3^2T_p^6$, and $h=2^{2/3}-1$, the three schedules predict
+\begin{center}
+\begin{tabular}{lll}\toprule
+Schedule & Pulse fraction & $D=-2\ln\mathcal V$\\\midrule
+Free evolution & none & $A+B$\\
+Halfway echo & $1/2$ & $9B/16$\\
+Cubic-cancelling echo & $2^{-1/3}$ & $h^2A$\\\bottomrule
+\end{tabular}
+\end{center}
+Here $h^2=0.345039996$. The two echo measurements determine $A$ and $B$ and predict the free-evolution measurement, rather than fitting it:
+\[
+ \boxed{D_{\rm free}=\frac{16}{9}D_{1/2}
+                 +\frac{D_{\alpha_3}}{(2^{2/3}-1)^2}.}
+\]
+For pure cubic noise with free visibility $1/2$, the halfway visibility is $2^{-9/16}=0.677127773$ and the cubic-cancelling visibility is $1$ in the ideal model. The pulse location and these ratios require no fitted noise amplitude.
+
+The independence assumption is testable but cannot be silently omitted. If $K=\operatorname{Cov}(C_1,C_3)T_p^4$, the free result is $A+B+2K$; the two echo results above are unchanged. Their closure residual is therefore $2K$, not automatic evidence against cubic noise. More generally, for jointly Gaussian $(C_1,C_2,C_3)$ with covariance matrix $\Sigma$,
+\[
+ D_\alpha=\boldsymbol m_\alpha^{\mathsf T}\Sigma\boldsymbol m_\alpha,
+ \qquad (m_\alpha)_k=T_p^k(2\alpha^k-1).
+\]
+Uncontrolled quadratic noise, pulse errors, relaxation, and visibility contrast must be measured or included. Three visibilities cannot identify a general three-coefficient covariance matrix. Conventional frequency noise of the form $\delta\omega(u)=3C_3u^2$ is observationally identical in this experiment: the test discriminates phase orders under stated noise assumptions, not every possible microscopic origin. Echo and moment-cancellation methods are established physics~\cite{echo}; the contribution here is a concrete test extracted from the framework's own cubic phase, not a claim that echo physics is new.
+
+\subsection{Proper-time scheduling and a finite-correlation prediction}
+Schedule the pulse at reference phase $\theta_{\rm ref}=\alpha_3\theta_{\rm ref,end}$ when the reference has constant proper frequency. In coordinate seconds its position is determined by
+\[
+ \int_{t_0}^{t_{\rm pulse}}N(t)\,\dd t
+ =\alpha_3\int_{t_0}^{t_{\rm end}}N(t)\,\dd t,
+ \qquad N=\frac{\dd\tau_p}{\dd t}=\frac1q.
+\]
+It need not occur at 79.37\% of coordinate duration. Changing variables in the phase integral gives
+\[
+ \Phi_{3,\alpha}=\int_{t_0}^{t_{\rm end}}y_\alpha(\tau_p(t))
+ 3C_3[\tau_p(t)-\tau_p(t_0)]^2N(t)\,\dd t.
+\]
+Keeping the lapse reproduces the proper-time result. Numerical integration checks three nonlinear monotone maps, including a clock whose rate increases strongly across the shot.
+
+To relax the quasistatic assumption, define the stochastic instantaneous differential frequency to be $3u^2 C_3(u)$, with stationary Gaussian covariance $R_3(u-v)$. This is an explicit extension of the model; it is not the derivative of a stochastic product $C_3(u)u^3$. Its phase variance is
+\begin{equation}
+ D_\alpha=9\int_0^{T_p}\!\int_0^{T_p}
+ y_\alpha(u)y_\alpha(v)u^2v^2R_3(u-v)\,\dd u\,\dd v.
+\end{equation}
+Take $R_3(\Delta)=\sigma_3^2e^{-|\Delta|/\tau_c}$, with correlation time $\tau_c$ in proper seconds. For free evolution, use symmetry about $u=v$ and integrate the inner integral:
+\begin{align}
+ J(u)&=\int_0^u v^2e^{-(u-v)/\tau_c}\,\dd v\\
+ &=\tau_cu^2-2\tau_c^2u+2\tau_c^3(1-e^{-u/\tau_c}),\\
+ I(T_p)&=2\int_0^{T_p}u^2J(u)\,\dd u\\
+ &=\frac{2\tau_cT_p^5}{5}-\tau_c^2T_p^4+\frac43\tau_c^3T_p^3-8\tau_c^6\nonumber\\
+ &\quad+4\tau_c^3e^{-T_p/\tau_c}
+       (\tau_cT_p^2+2\tau_c^2T_p+2\tau_c^3),\\
+ D_{\rm free}&=9\sigma_3^2 I(T_p).
+\end{align}
+All terms in $I$ have units s$^6$. For $T_p\ll\tau_c$, the covariance is nearly constant, giving $D_{\rm free}\sim\sigma_3^2T_p^6$. For $T_p\gg\tau_c$, the leading term gives
+\[
+ D_{\rm free}\sim\frac{18}{5}\sigma_3^2\tau_cT_p^5.
+\]
+With a single fixed-fraction pulse in the fast-noise limit, the leading local covariance contribution contains $y_\alpha^2=1$, so it is the same as free evolution. Thus the model predicts both a sixth-to-fifth-power crossover and loss of cubic-echo cancellation. Numerical integration of $J'=y(u)u^2-J/\tau_c$ and $D'=18\sigma_3^2y(u)u^2J$ checks the limits without cancellation of large terms in the closed formula. A measured crossover alone would not establish this noise mechanism; the correlation time and pulse response must agree across measurements with the same parameters.
+
+\section{What the OpenAI and number-theory crosswalk contributes}
+The reviewed OpenAI slow-clock manuscript~\cite{openai} provides a constructive way to calculate the forcing generated by changing a clock. In dimensionless variables, let $\theta=g(t)$, $b=g'(t)$, and $v=bW(g(t),x)$. Then
+\begin{equation}
+ \partial_tv+(v\cdot\nabla)v-\nu\Delta v
+ =b'W+b^2[\partial_\theta W+(W\cdot\nabla)W]-\nu b\Delta W.
+\end{equation}
+Pressure must also be carried through the specified fluid equation. For $g=(1+t)^q-1$, the generic nonzero viscous term has square-integrable temporal amplitude when $q<1/2$, while $q>0$ ensures an unbounded clock. Both $1/3$ and $1/4$ qualify. Restoring dimensions requires reference scales for both clocks. The construction supplies a method, not a unique selection of the cubic root.
+
+The supplied Alp\"oge result concerns a separate number-theoretic proof. The Lean FRO and Mathlib statement~\cite{lean} reports its verification; no local verification of the full proof was performed here. A proof-dependency graph is a graph of logical dependencies, not a measured propagation field. The local temporal crosswalk of the associated prime-power sum yields, for $u=\log x$,
+\begin{equation}
+ K''-\tfrac14K=\sum_{n\ge2}\frac{\Lambda(n)}{\sqrt n}\delta(u-\log n)-e^{u/2}.
+\end{equation}
+Here $\Lambda(n)$ is the von Mangoldt function. This driven equation follows by differentiation, without assuming the Riemann hypothesis. Under $u=u(v)$, with $a=\dd u/\dd v$, its continuous forcing acquires $a^2$ and each delta impulse acquires one $a$ after the delta Jacobian. Neither this identity nor a cubic reparameterization independently proves the hypothesis or a physical law.
+
+
+\subsection{What sharp transport stability says about a clock map}
+The OpenAI manuscript \emph{Sharp One-Third Stability of Brenier Maps}~\cite{transport} proves a bound of the form
+\[
+ \|T_\mu-T_\nu\|_{L^2(\rho)}\le C(K,Y)W_2(\mu,\nu)^{1/3}
+\]
+for a uniform source on a compact convex body $K\subset\mathbb R^d$, $d\ge2$, with nonempty interior, and targets supported in a fixed compact set $Y$. $W_2$ is quadratic Wasserstein distance. The theorem's one-third exponent does not select a cubic physical clock. Its sharp example uses the gradients of
+\[
+ u_a(x)=\max\{-x_1,x_1,a\},\qquad
+ \widetilde u_a(x)=\max\{-x_1,x_1,a+(a/2)x_2\}
+\]
+on the uniform cube $[-1,1]^d$. For small positive $a$, reassigned source cells contribute $a/4$ to the squared map distance; the vertical tilt contributes $a^3/4$. Thus
+\[
+ \|T_\mu-T_\nu\|_2=\tfrac12\sqrt{a(1+a^2)},\qquad
+ W_2(\mu,\nu)=\tfrac12a^{3/2}.
+\]
+Their ratio to $W_2^\beta$ diverges as $a^{(1-3\beta)/2}$ for $\beta>1/3$. This is a multidimensional cell-reassignment effect. A spatial coordinate relabelled as time does not supply the missing dimension or hypotheses. The repository reports a Lean formalization; that formal project was not built locally.
+
+A strictly increasing proper-clock map has a stronger, exact one-dimensional calibration relation. Fix coordinate duration $T$ and proper duration $T_p$ and put $u=t/T$, $r(u)=\tau_p(Tu)/T_p$, with elapsed clocks starting at zero. Uniform sampling of $u\in[0,1]$ induces a distribution $\mu$ of $r(u)$. Monotonicity gives $F_\mu(r(u))=u$, so $r(u)=F_\mu^{-1}(u)$, up to the usual measure-zero qualifications. The one-dimensional optimal-transport formula then yields
+\begin{align}
+ W_2(\mu,\nu)^2
+ &=\int_0^1|F_\mu^{-1}(u)-F_\nu^{-1}(u)|^2\,\dd u\\
+ &=\int_0^1|r_\mu(u)-r_\nu(u)|^2\,\dd u,\\
+ \boxed{\left[\frac1T\int_0^T|\tau_{p,\mu}(t)-\tau_{p,\nu}(t)|^2\,\dd t\right]^{1/2}}
+ &\boxed{=T_p W_2(\mu,\nu).}
+\end{align}
+The right side is in proper seconds. It is a calibration identity, not a new force law. As a worked family that retains both clock endpoints, take
+\begin{align}
+ r_\epsilon(u)&=u+\epsilon(u^3-u),\qquad -\tfrac12<\epsilon<1,\\
+ N(t)&=\frac{T_p}{T}[1+\epsilon(3u^2-1)]>0,
+ \qquad q=1/N,\\
+ W_2(\mu_\epsilon,\mu_0)^2
+ &=\epsilon^2\int_0^1(u^6-2u^4+u^2)\,\dd u\\
+ &=\epsilon^2\left(\tfrac17-\tfrac25+\tfrac13\right)
+ =\frac8{105}\epsilon^2.
+\end{align}
+At $\epsilon=0.10$, the RMS proper-clock deviation from the affine map is $0.027602622374\,T_p$, or $27.602622374$ ms when $T_p=1$ s. This gives a dimensional error scale against which a proposed cubic clock can be fitted or rejected. It requires known common endpoints, monotonicity, uniform coordinate sampling (or explicit reweighting), and treatment of measurement noise. Finite empirical quantiles only estimate the identity's population distributions. Small clock-value RMS error does not itself bound errors in $N$, its derivatives, or local cubic phase coefficients; derivative calibration needs extra regularity and data.
+
+\subsection{A verified-mathematics tool with a limited application}
+The expert note accompanying Anthropic's zeta work gives, for Hermitian matrices $A,B$ with $A\succeq0$,
+\begin{equation}
+ \operatorname{rank}A\ge 2\operatorname{tr}A+4\operatorname{tr}B
+ -4n_+(B)-\|A+B\|_{\rm HS}^2.
+\end{equation}
+Here $n_+$ counts positive eigenvalues; see Lemma 3.4~\cite{ranknote}. This can bound independent signatures only after an experiment supplies a justified positive-semidefinite signal matrix and a separately specified nuisance matrix. Setting $A=\operatorname{diag}(1,1,0)$, $B=0$ gives rank $2$ and bound $2$; 100 deterministic random examples check the implementation. These synthetic matrices contain no evidence for extra time dimensions. A noisy empirical covariance alone cannot identify the required physical decomposition.
+
+The newer black-hole results concern a weak-coupling thermal gauge theory and a two-dimensional conformal-field bootstrap~\cite{anthropic}. The Temporal Framework has not supplied their action, symmetry, positivity, and boundary assumptions. Substituting $x=ct$ cannot transfer those conclusions to gravity or cosmology here. Their value is the demonstrated workflow of explicit assumptions, analytic derivation, numerical testing, and formal verification. Reported formal checks in those projects are not local formal checks of these manuscripts.
+
+\section{Reproducibility and the next decisive comparison}
+The accompanying revision bundle contains the finite-mass E1 script, the central-field magnetic check, and the crosswalk scripts with their inputs and outputs. The three audit passes separately examine equations and units, numerical values, and reference/novelty claims. The source PDFs remain unchanged.
+
+The next discriminating atomic test is to freeze the many-electron engine and its dipoles, then predict a withheld set of lifetimes and branching fractions with uncertainty. The gravity test must first specify a physical source for the kernel; the cosmology test must first specify conservation, an action or closure relation, and initial conditions. A new law requires a departure that improves predictions under those tests. The present edition establishes useful calculations and rules out unsupported interpretations; it does not claim that such a departure has already been found.
+The December 14 continuation adds \texttt{scripts/check\_cubic\_echo\_transport.py} and its JSON results: 57 synthetic checks of pulse moments, Gaussian coherence, correlated-noise limits, clock conversion, and transport examples. These checks establish agreement between the stated formulas and numerical calculations. They contain no observational dataset. The concrete next comparison is the three-schedule visibility test with a calibrated proper clock, independently characterized noise, and pulse controls.
+
+\begin{thebibliography}{99}
+\bibitem{wf} W. L. Wiese and J. R. Fuhr, J. Phys. Chem. Ref. Data \textbf{38}, 565 (2009), Table 6. \href{https://doi.org/10.1063/1.3077727}{doi:10.1063/1.3077727}.
+\bibitem{klm} S. G. Karshenboim, R. N. Lee and A. I. Milstein, Phys. Rev. A \textbf{72}, 042101 (2005). \href{https://arxiv.org/abs/hep-ph/0506060}{hep-ph/0506060}.
+\bibitem{schwinger} J. Schwinger, Phys. Rev. \textbf{75}, 1912 (1949). \href{https://doi.org/10.1103/PhysRev.75.1912}{doi:10.1103/PhysRev.75.1912}.
+\bibitem{openai} OpenAI math repository, \emph{Scalar Potentials and Slow Clocks for Forced Fluid Computation}, September 27, 2026; local equation crosswalk dated November 30, 2026. \url{https://github.com/openai/math}.
+\bibitem{lean} Lean FRO and Mathlib Initiative, \emph{Lean verification of the Riemann Hypothesis}, November 21, 2026. \url{https://leanprover-community.github.io/blog/posts/riemann-hypothesis/}.
+\bibitem{ranknote} \emph{67\% of the zeroes are on the line}, expert note accompanying Anthropic's zeta research, Lemma 3.4, p.~5. \url{https://assets.claude.com/23455459f8832d06bb175cc0f88d019aed962ef8.pdf}.
+\bibitem{anthropic} Anthropic, \emph{Claude solves two open problems in the physics of black holes}, November 17, 2026, with linked preprints. \url{https://www.anthropic.com/research/claude-black-hole-physics}.
+\bibitem{echo} W. Yang and R.-B. Liu, \emph{Universality of Uhrig Dynamical Decoupling for Suppressing Qubit Pure Dephasing and Relaxation}, Phys. Rev. Lett. \textbf{101}, 180403 (2008). \url{https://arxiv.org/abs/0807.4058}.
+\bibitem{bacon} Boulder Atomic Clock Optical Network (BACON) Collaboration, \emph{Frequency ratio measurements at 18-digit accuracy using an optical clock network}, Nature \textbf{591}, 564--569 (2021). \href{https://doi.org/10.1038/s41586-021-03253-4}{doi:10.1038/s41586-021-03253-4}.
+\bibitem{transport} OpenAI math repository, \emph{Sharp One-Third Stability of Brenier Maps}, September 25, 2026, Theorem 1.1 and Proposition 2.2. \href{https://github.com/openai/math/tree/main/preprints/Sharp-One-Third-Stability-of-Brenier-Maps-September-25-2026}{Manuscript and source}; \href{https://github.com/openai/math/blob/main/lean/docs/374.md}{reported formalization scope}.
+\bibitem{affinecurve} N. Hu, \emph{Affine geometry of space curves and homogeneous surfaces}, Hokkaido University Technical Report Series in Mathematics 154 (2012), Sections 2.2 and 3.1. \href{https://doi.org/10.14943/81516}{doi:10.14943/81516}.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,22 @@
+{
+  "title": "Chronowave Dynamics: Temporal Framework Second edition: coordinates, clocks, and predictive observables",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "The Temporal Framework is reformulated as a calculational language for spatial light-times, proper time, spectral periods, and decay times. Its central substitution is s_i=x_i/c, together with the full chain rule for a nonuniform clock. This edition derives quantities that can actually be compared: atomic lifetimes and branching fractions, a bound-electron magnetic response, orbital clock rates, and retarded signal-arrival times. A finite-mass hydrogen calculation predicts four E1 lifetimes within 0.012\\% of the selected reference calculations without fitting wavelengths or lifetimes. The result supports this calculational implementation of established emission physics. It does not establish three independent timelike dimensions or a replacement for relativistic time dilation. Gravity and cosmology are retained as source and conservation problems with explicit tests. The search for a new law remains open, with specific candidate consequences rather than a declaration of discovery.",
+  "creators": [
+    {
+      "name": "Anthony M. Vargas"
+    }
+  ],
+  "version": "2.0.0",
+  "publication_date": "2026-12-14",
+  "access_right": "open",
+  "license": "cc-by-nc-nd-4.0",
+  "keywords": [
+    "Temporal Framework",
+    "Chronowave Dynamics",
+    "proper time",
+    "coordinate time"
+  ],
+  "language": "eng"
+}
